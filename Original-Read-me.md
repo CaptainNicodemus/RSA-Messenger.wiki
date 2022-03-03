@@ -1,4 +1,4 @@
-![Vulcans](./docs/Logo_White.png)
+![Vulcans](https://raw.githubusercontent.com/CaptainNicodemus/RSA-Messenger/master/docs/Logo_White.png)
 # RSA Messenger v0.5
 
 ## Table of contents
