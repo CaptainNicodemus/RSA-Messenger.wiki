@@ -1,5 +1,5 @@
 ![Vulcans](https://raw.githubusercontent.com/CaptainNicodemus/RSA-Messenger/master/docs/Logo_White.png)
-# RSA Messenger v0.5
+# RSA Messenger - read me
 
 ## Table of contents
 
